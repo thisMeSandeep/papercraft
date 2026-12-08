@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# review stills and contact sheets (scratch: tools/review.py and tools/stills.py regenerate them)
+frames/

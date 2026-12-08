@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #c9c6b4; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+</style>
+<!-- served from the studio root (tools/*.py do this): every episode shares one engine, one cast and one set library -->
+<script type="importmap">{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+  "papercraft/": "/studio/", "studio/": "/studio/", "cast/": "/cast/", "sets/": "/sets/"
+} }</script>
+</head>
+<body>
+<script type="module" src="./episode.js"></script>
+</body>
+</html>
